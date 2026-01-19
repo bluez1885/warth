@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>📖 مجلة موهوبنا - العدد الأول</title>
+    <meta name="description" content="مجلة إلكترونية تفاعلية تعرض إبداعات ومواهب طلابنا">
+    <meta name="keywords" content="مجلة, مواهب, إبداع, طلاب, رقمية, تفاعلية">
+    <meta name="author" content="مجلة موهوبنا">
+    
+    <!-- Open Graph للشبكات الاجتماعية -->
+    <meta property="og:title" content="📖 مجلة موهوبنا - العدد الأول">
+    <meta property="og:description" content="مجلة إلكترونية تفاعلية تعرض إبداعات ومواهب طلابنا">
+    <meta property="og:image" content="images/og-image.png">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مجلة موهوبنا - العدد الأول">
+    <meta name="twitter:description" content="مجلة إلكترونية تفاعلية تعرض إبداعات ومواهب طلابنا">
+    
+    <!-- الخطوط العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- الأنماط -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+    
+    <!-- أنيميشن إضافية -->
+    <style>
+        /* أنيميشن القلب مع تأثيرات متقدمة */
+        @keyframes pageFlipIn {
+            0% {
+                transform: rotateY(180deg) scale(0.95);
+                opacity: 0;
+                filter: blur(5px);
+            }
+            30% {
+                transform: rotateY(120deg) scale(0.97);
+                opacity: 0.3;
+                filter: blur(3px);
+            }
+            70% {
+                transform: rotateY(60deg) scale(0.99);
+                opacity: 0.7;
+                filter: blur(1px);
+            }
+            100% {
+                transform: rotateY(0deg) scale(1);
+                opacity: 1;
+                filter: blur(0);
+            }
+        }
+        
+        @keyframes pageFlipOut {
+            0% {
+                transform: rotateY(0deg) scale(1);
+                opacity: 1;
+                filter: blur(0);
+            }
+            30% {
+                transform: rotateY(-60deg) scale(0.99);
+                opacity: 0.7;
+                filter: blur(1px);
+            }
+            70% {
+                transform: rotateY(-120deg) scale(0.97);
+                opacity: 0.3;
+                filter: blur(3px);
+            }
+            100% {
+                transform: rotateY(-180deg) scale(0.95);
+                opacity: 0;
+                filter: blur(5px);
+            }
+        }
+        
+        @keyframes rippleWave {
+            0% {
+                transform: scale(0);
+                opacity: 0.7;
+            }
+            100% {
+                transform: scale(10);
+                opacity: 0;
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            25% {
+                transform: translateY(-20px) rotate(5deg);
+            }
+            50% {
+                transform: translateY(-10px) rotate(-5deg);
+            }
+            75% {
+                transform: translateY(-15px) rotate(3deg);
+            }
+        }
+        
+        @keyframes gentleShake {
+            0%, 100% { 
+                transform: translateX(0) rotateY(0) scale(1);
+            }
+            25% { 
+                transform: translateX(-3px) rotateY(-1deg) scale(1.002);
+            }
+            75% { 
+                transform: translateX(3px) rotateY(1deg) scale(1.002);
+            }
+        }
+        
+        @keyframes pageGlow {
+            0%, 100% { 
+                box-shadow: 
+                    0 25px 70px rgba(0, 0, 0, 0.12),
+                    inset 0 0 0 1px rgba(255, 255, 255, 0.6),
+                    0 0 0 rgba(126, 157, 162, 0);
+            }
+            50% { 
+                box-shadow: 
+                    0 25px 70px rgba(0, 0, 0, 0.15),
+                    inset 0 0 0 1px rgba(255, 255, 255, 0.8),
+                    0 0 40px rgba(126, 157, 162, 0.4);
+            }
+        }
+        
+        @keyframes dotBounce {
+            0%, 100% { 
+                transform: scale(1) translateX(0);
+            }
+            50% { 
+                transform: scale(1.2) translateX(-5px);
+            }
+        }
+        
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        @keyframes fadeOut {
+            from {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            to {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+        }
+        
+        @keyframes scaleIn {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes badgeAppear {
+            from {
+                opacity: 0;
+                transform: translateY(30px) rotate(-10deg);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) rotate(0);
+            }
+        }
+        
+        @keyframes titleGradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        @keyframes waveMove {
+            0% { 
+                transform: translateX(0) skewY(0deg);
+                opacity: 0.3;
+            }
+            33% { 
+                transform: translateX(-25%) skewY(2deg);
+                opacity: 0.4;
+            }
+            66% { 
+                transform: translateX(-50%) skewY(-2deg);
+                opacity: 0.3;
+            }
+            100% { 
+                transform: translateX(-75%) skewY(1deg);
+                opacity: 0.2;
+            }
+        }
+        
+        /* إشعارات */
+        .notification {
+            animation: fadeUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                      fadeOut 0.4s cubic-bezier(0.6, -0.28, 0.735, 0.045) 2.5s forwards;
+        }
+    </style>
+</head>
+<body>
+    <!-- خلفية متحركة متطورة -->
+    <div class="advanced-bg">
+        <div class="bg-layer layer-1"></div>
+        <div class="bg-layer layer-2"></div>
+        <div class="bg-layer layer-3"></div>
+        <div class="bg-gradient"></div>
+    </div>
+    
+    <!-- موجات متحركة -->
+    <div class="wave-container">
+        <div class="wave-line w1"></div>
+        <div class="wave-line w2"></div>
+        <div class="wave-line w3"></div>
+        <div class="wave-line w4"></div>
+    </div>
+
+    <!-- مؤشر الصفحات المتقدم -->
+    <div class="advanced-indicator">
+        <div class="indicator-container">
+            <div class="indicator-line"></div>
+            <div class="indicator-dots" id="indicatorDots"></div>
+            <div class="indicator-progress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="indicator-text" id="indicatorText">الصفحة 1</div>
+        </div>
+    </div>
+
+    <!-- القارئ الرئيسي مع تأثيرات 3D -->
+    <div class="magazine-3d-reader">
+        <!-- إطار المجلة -->
+        <div class="magazine-frame">
+            <div class="frame-decoration top-left"></div>
+            <div class="frame-decoration top-right"></div>
+            <div class="frame-decoration bottom-left"></div>
+            <div class="frame-decoration bottom-right"></div>
+            
+            <!-- زر الصفحة السابقة -->
+            <button class="advanced-nav-btn prev-btn" onclick="magazine.prevPage()" aria-label="الصفحة السابقة">
+                <div class="btn-icon">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                <div class="btn-text">السابق</div>
+                <div class="btn-effect"></div>
+            </button>
+
+            <!-- حاوية الصفحات -->
+            <div class="magazine-3d-container" id="pagesContainer">
+                <!-- الصفحة 0: الغلاف -->
+                <div class="magazine-3d-page active" id="page-0" data-page="0">
+                    <div class="page-3d-inner">
+                        <div class="cover-3d">
+                            <!-- تأثيرات الغلاف -->
+                            <div class="cover-effects">
+                                <div class="cover-particle p1"></div>
+                                <div class="cover-particle p2"></div>
+                                <div class="cover-particle p3"></div>
+                                <div class="cover-particle p4"></div>
+                                <div class="cover-light"></div>
+                            </div>
+                            
+                            <!-- محتوى الغلاف -->
+                            <div class="cover-content-3d">
+                                <div class="magazine-badge-3d" data-animate="badge">
+                                    <span class="badge-icon">📚</span>
+                                    <span class="badge-text">العدد الأول</span>
+                                </div>
+                                
+                                <h1 class="magazine-title-3d">
+                                    <span class="title-line-1" data-animate="title">مجلة</span>
+                                    <span class="title-line-2" data-animate="title">موهوبنا</span>
+                                </h1>
+                                
+                                <div class="title-decoration">
+                                    <div class="decoration-line"></div>
+                                    <div class="decoration-dot"></div>
+                                    <div class="decoration-line"></div>
+                                </div>
+                                
+                                <p class="magazine-subtitle-3d" data-animate="subtitle">
+                                    <i class="fas fa-star"></i>
+                                    إبداع وتميز طلابنا
+                                    <i class="fas fa-star"></i>
+                                </p>
+                                
+                                <div class="cover-meta">
+                                    <div class="meta-item" data-animate="meta">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <span>1445هـ - 2024م</span>
+                                    </div>
+                                    <div class="meta-item" data-animate="meta">
+                                        <i class="fas fa-book-open"></i>
+                                        <span>12 صفحة تفاعلية</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- أزرار البدء -->
+                            <div class="cover-actions" data-animate="actions">
+                                <button class="start-btn" onclick="magazine.nextPage()">
+                                    <span class="btn-label">ابدأ الرحلة</span>
+                                    <span class="btn-arrow">→</span>
+                                    <div class="btn-sparkle"></div>
+                                </button>
+                                
+                                <a href="#features" class="explore-btn">
+                                    <i class="fas fa-compass"></i>
+                                    استكشاف المميزات
+                                </a>
+                            </div>
+                            
+                            <!-- عداد الزوار -->
+                            <div class="visitor-counter">
+                                <i class="fas fa-eye"></i>
+                                <span id="visitorCount">1,234</span>
+                                <span>قارئ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الصفحة 1: الفهرس -->
+                <div class="magazine-3d-page" id="page-1" data-page="1">
+                    <div class="page-3d-inner">
+                        <div class="page-header-3d">
+                            <div class="page-number-3d" data-number="01">01</div>
+                            <h2 class="page-title-3d">
+                                <i class="fas fa-bookmark"></i>
+                                فهرس المحتويات
+                            </h2>
+                            <div class="page-subtitle">استكشف صفحات الإبداع</div>
+                        </div>
+
+                        <div class="advanced-toc">
+                            <!-- الأقسام الرئيسية -->
+                            <div class="toc-main-sections">
+                                <div class="toc-main-item" onclick="magazine.goToPage(2)">
+                                    <div class="main-item-icon">
+                                        <i class="fas fa-comment-dots"></i>
+                                    </div>
+                                    <div class="main-item-content">
+                                        <h3>كلمة الترحاب</h3>
+                                        <p>رسالة ترحيبية من القائمين على المجلة</p>
+                                        <div class="main-item-meta">
+                                            <span class="meta-tag">صفحة 2</span>
+                                            <span class="meta-time">قراءة 2 دقيقة</span>
+                                        </div>
+                                    </div>
+                                    <div class="main-item-arrow">
+                                        <i class="fas fa-arrow-left"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="toc-main-item" onclick="magazine.goToPage(3)">
+                                    <div class="main-item-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="main-item-content">
+                                        <h3>كلمة المشرفين</h3>
+                                        <p>توجيهات وإرشادات من فريق الإشراف</p>
+                                        <div class="main-item-meta">
+                                            <span class="meta-tag">صفحة 3</span>
+                                            <span class="meta-time">قراءة 3 دقائق</span>
+                                        </div>
+                                    </div>
+                                    <div class="main-item-arrow">
+                                        <i class="fas fa-arrow-left"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- شبكة الأركان -->
+                            <div class="toc-grid-header">
+                                <h3><i class="fas fa-gem"></i> أركان المواهب</h3>
+                                <p class="subtitle">7 أركان إبداعية متنوعة</p>
+                            </div>
+                            
+                            <div class="toc-grid-3d">
+                                <div class="toc-3d-card" onclick="magazine.goToPage(4)" data-category="quran">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-book-quran"></i>
+                                    </div>
+                                    <h4>ركن التجويد</h4>
+                                    <p>جمال التلاوة وإتقان الأداء</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 8 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 24 عمل</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card" onclick="magazine.goToPage(5)" data-category="speech">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-microphone-alt"></i>
+                                    </div>
+                                    <h4>ركن الإلقاء</h4>
+                                    <p>فنون الخطابة والتعبير</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 6 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 18 عمل</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card" onclick="magazine.goToPage(6)" data-category="photo">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                    <h4>ركن التصوير</h4>
+                                    <p>عدسات إبداعية واحترافية</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 7 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 32 صورة</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card" onclick="magazine.goToPage(7)" data-category="tech">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <h4>ركن البرمجة</h4>
+                                    <p>إبداعات تقنية ومشاريع رقمية</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 5 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 15 مشروع</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card" onclick="magazine.goToPage(8)" data-category="art">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-palette"></i>
+                                    </div>
+                                    <h4>ركن الرسم</h4>
+                                    <p>فنون تشكيلية وألوان مبدعة</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 9 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 27 لوحة</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card" onclick="magazine.goToPage(9)" data-category="calligraphy">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-pen-nib"></i>
+                                    </div>
+                                    <h4>ركن الخط العربي</h4>
+                                    <p>جمال الحرف وروعة التشكيل</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 6 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 21 عمل</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card" onclick="magazine.goToPage(10)" data-category="craft">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-hands"></i>
+                                    </div>
+                                    <h4>الأعمال اليدوية</h4>
+                                    <p>إبداعات يدوية ومهارات حرفية</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-user-graduate"></i> 8 طلاب</span>
+                                        <span><i class="fas fa-trophy"></i> 35 عمل</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                                
+                                <div class="toc-3d-card toc-highlight" onclick="magazine.goToPage(11)">
+                                    <div class="card-3d-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <h4>كلمة الوداع</h4>
+                                    <p>ختام الرحلة وبدايات جديدة</p>
+                                    <div class="card-stats">
+                                        <span><i class="fas fa-book-reader"></i> الصفحة الأخيرة</span>
+                                        <span><i class="fas fa-award"></i> خاتمة مميزة</span>
+                                    </div>
+                                    <div class="card-glow"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- إحصائيات سريعة -->
+                            <div class="toc-stats">
+                                <div class="stat-box">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="stat-content">
+                                        <h4>49+</h4>
+                                        <p>طالب مبدع</p>
+                                    </div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="stat-content">
+                                        <h4>172+</h4>
+                                        <p>عمل إبداعي</p>
+                                    </div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="stat-content">
+                                        <h4>45+</h4>
+                                        <p>دقيقة قراءة</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="page-footer-3d">
+                            <div class="footer-actions">
+                                <button class="action-btn outline" onclick="magazine.goToPage(0)">
+                                    <i class="fas fa-home"></i>
+                                    الغلاف
+                                </button>
+                                <button class="action-btn" onclick="magazine.goToPage(2)">
+                                    ابدأ القراءة
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                            <div class="page-hint">
+                                <i class="fas fa-lightbulb"></i>
+                                يمكنك النقر على أي قسم للانتقال المباشر إليه
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الصفحة 2: كلمة الترحاب -->
+                <div class="magazine-3d-page" id="page-2" data-page="2">
+                    <div class="page-3d-inner">
+                        <div class="page-header-3d">
+                            <div class="page-number-3d" data-number="02">02</div>
+                            <h2 class="page-title-3d">
+                                <i class="fas fa-comment-dots"></i>
+                                كلمة الترحاب
+                            </h2>
+                        </div>
+
+                        <div class="content-3d-wrapper">
+                            <div class="speech-3d-card">
+                                <div class="speech-3d-header">
+                                    <div class="speech-avatar-3d">
+                                        <div class="avatar-icon">
+                                            <i class="fas fa-heart"></i>
+                                        </div>
+                                        <div class="avatar-glow"></div>
+                                    </div>
+                                    <div class="speech-header-content">
+                                        <h3>بسم الله الرحمن الرحيم</h3>
+                                        <div class="speech-meta">
+                                            <span class="meta-item">
+                                                <i class="fas fa-user-tie"></i>
+                                                كلمة ترحيبية
+                                            </span>
+                                            <span class="meta-item">
+                                                <i class="fas fa-clock"></i>
+                                                قراءة: 2 دقيقة
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="speech-3d-body">
+                                    <div class="speech-intro">
+                                        <p><strong>أبناءنا الأعزاء، طلابنا الموهوبين،</strong></p>
+                                        <p>نرحب بكم في رحاب العدد الأول من مجلتكم "<span class="highlight">موهوبنا</span>"، التي تأتي ثمرة جهد متميز وإبداع متواصل لطلابنا الأعزاء.</p>
+                                    </div>
+                                    
+                                    <div class="speech-quote">
+                                        <div class="quote-icon-left">
+                                            <i class="fas fa-quote-right"></i>
+                                        </div>
+                                        <p class="quote-text">الموهبة كالنبات النادر، تحتاج إلى بيئة خصبة، وعناية مستمرة، وشمس التشجيع لتزهر وتثمر.</p>
+                                        <div class="quote-icon-right">
+                                            <i class="fas fa-quote-left"></i>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="speech-content">
+                                        <p>لطالما آمنا بأن كل طالب يحمل في داخله <strong>كنزاً من الإمكانيات</strong> و<strong>بحراً من المواهب</strong>، ينتظر من يكتشفه ويساعده على إبرازه. وهذه المجلة ليست مجرد صفحات مطبوعة، بل هي منبر لهذه المواهب، ووسيلة لتشجيع الإبداع، وجسر لتعزيز الثقة بالنفس.</p>
+                                        
+                                        <div class="content-highlight">
+                                            <div class="highlight-icon">
+                                                <i class="fas fa-bullseye"></i>
+                                            </div>
+                                            <div class="highlight-content">
+                                                <h4>رسالتنا واضحة:</h4>
+                                                <p>أن نكون صوتاً لكل موهبة، ونافذة لكل إبداع، ومنصة لكل تميز.</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <p>لقد شاهدنا خلال الفصل الدراسي إبداعات مبهرة في مختلف المجالات، مما يؤكد أن طلابنا قادرون على الإبداع والتميز عندما نمنحهم الفرصة والثقة، ونسهل لهم الطريق.</p>
+                                        
+                                        <div class="speech-message-box">
+                                            <div class="message-icon">
+                                                <i class="fas fa-envelope-open-text"></i>
+                                            </div>
+                                            <div class="message-content">
+                                                <p><strong>هذه المجلة رسالة لكل طالب:</strong></p>
+                                                <p class="message-text">أنت مبدع، أنت متميز، أنت قادر، أنت مستقبل واعد.</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <p class="speech-closing">
+                                            <strong>وفقكم الله جميعاً، ودمتم مصدر فخر واعتزاز، وسفراء للإبداع والتميز.</strong>
+                                        </p>
+                                    </div>
+                                    
+                                    <div class="speech-signature-3d">
+                                        <div class="signature-line"></div>
+                                        <div class="signature-content">
+                                            <p class="signature-name">القائمون على المجلة</p>
+                                            <p class="signature-date">
+                                                <i class="fas fa-calendar-check"></i>
+                                                ربيع الأول 1445هـ
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="speech-3d-footer">
+                                    <div class="speech-tags">
+                                        <span class="tag"><i class="fas fa-hashtag"></i> ترحيب</span>
+                                        <span class="tag"><i class="fas fa-hashtag"></i> إبداع</span>
+                                        <span class="tag"><i class="fas fa-hashtag"></i> تميز</span>
+                                        <span class="tag"><i class="fas fa-hashtag"></i> مستقبل</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="page-footer-3d">
+                            <div class="footer-actions">
+                                <button class="action-btn outline" onclick="magazine.goToPage(1)">
+                                    <i class="fas fa-arrow-right"></i>
+                                    الفهرس
+                                </button>
+                                <div class="reading-time">
+                                    <i class="fas fa-hourglass-half"></i>
+                                    <span>وقت القراءة المقدر: 2 دقيقة</span>
+                                </div>
+                                <button class="action-btn" onclick="magazine.goToPage(3)">
+                                    التالي
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الصفحة 3: كلمة المشرفين -->
+                <div class="magazine-3d-page" id="page-3" data-page="3">
+                    <div class="page-3d-inner">
+                        <div class="page-header-3d">
+                            <div class="page-number-3d" data-number="03">03</div>
+                            <h2 class="page-title-3d">
+                                <i class="fas fa-users"></i>
+                                كلمة المشرفين
+                            </h2>
+                        </div>
+
+                        <div class="content-3d-wrapper">
+                            <div class="speech-3d-card">
+                                <div class="speech-3d-header">
+                                    <div class="speech-avatar-3d">
+                                        <div class="avatar-icon">
+                                            <i class="fas fa-user-tie"></i>
+                                        </div>
+                                        <div class="avatar-glow"></div>
+                                    </div>
+                                    <div class="speech-header-content">
+                                        <h3>مرحباً بكم في رحلة الإبداع</h3>
+                                        <div class="speech-meta">
+                                            <span class="meta-item">
+                                                <i class="fas fa-user-friends"></i>
+                                                فريق الإشراف
+                                            </span>
+                                            <span class="meta-item">
+                                                <i class="fas fa-clock"></i>
+                                                قراءة: 3 دقائق
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="speech-3d-body">
+                                    <div class="speech-intro">
+                                        <p><strong>طلابنا الأعزاء، زملاؤنا المعلمون،</strong></p>
+                                        <p>نحن اليوم نفتح معكم صفحات جديدة من الإبداع، نسلط الضوء من خلالها على مواهب طلابنا التي تستحق التقدير والاهتمام، ونؤكد أن الإبداع ليس حكراً على مجال دون آخر.</p>
+                                    </div>
+                                    
+                                    <!-- إحصائيات -->
+                                    <div class="stats-3d-grid">
+                                        <div class="stat-3d-item" data-stat="7">
+                                            <div class="stat-3d-icon">
+                                                <i class="fas fa-layer-group"></i>
+                                            </div>
+                                            <div class="stat-3d-content">
+                                                <h4>7</h4>
+                                                <p>أركان إبداعية</p>
+                                            </div>
+                                            <div class="stat-3d-glow"></div>
+                                        </div>
+                                        
+                                        <div class="stat-3d-item" data-stat="49">
+                                            <div class="stat-3d-icon">
+                                                <i class="fas fa-user-graduate"></i>
+                                            </div>
+                                            <div class="stat-3d-content">
+                                                <h4>49+</h4>
+                                                <p>طالب مبدع</p>
+                                            </div>
+                                            <div class="stat-3d-glow"></div>
+                                        </div>
+                                        
+                                        <div class="stat-3d-item" data-stat="172">
+                                            <div class="stat-3d-icon">
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                            <div class="stat-3d-content">
+                                                <h4>172+</h4>
+                                                <p>عمل إبداعي</p>
+                                            </div>
+                                            <div class="stat-3d-glow"></div>
+                                        </div>
+                                        
+                                        <div class="stat-3d-item" data-stat="45">
+                                            <div class="stat-3d-icon">
+                                                <i class="fas fa-clock"></i>
+                                            </div>
+                                            <div class="stat-3d-content">
+                                                <h4>45+</h4>
+                                                <p>دقيقة إبداع</p>
+                                            </div>
+                                            <div class="stat-3d-glow"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- قائمة المميزات -->
+                                    <div class="features-3d-list">
+                                        <h4 class="features-title">
+                                            <i class="fas fa-check-circle"></i>
+                                            في هذا العدد، ستشاهدون:
+                                        </h4>
+                                        
+                                        <div class="features-grid">
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-book-quran"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>تلاوات قرآنية</h5>
+                                                    <p>تلاوات مؤثرة بأصوات ندية</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-microphone-alt"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>إلقاءات خطابية</h5>
+                                                    <p>خطب ومقالات مؤثرة</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-camera"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>لقطات مصورة</h5>
+                                                    <p>صور تعكس جمال الإبداع</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-code"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>مشاريع برمجية</h5>
+                                                    <p>حلول تقنية مبتكرة</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-palette"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>لوحات فنية</h5>
+                                                    <p>أعمال فنية متميزة</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-pen-nib"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>أعمال خطية</h5>
+                                                    <p>خطوط عربية جميلة</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-hands"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>أعمال يدوية</h5>
+                                                    <p>إبداعات حرفية مدهشة</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="feature-3d-item">
+                                                <div class="feature-icon">
+                                                    <i class="fas fa-heart"></i>
+                                                </div>
+                                                <div class="feature-content">
+                                                    <h5>قصص نجاح</h5>
+                                                    <p>تجارب ملهمة ومؤثرة</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="inspiration-3d-box">
+                                        <div class="inspiration-icon">
+                                            <i class="fas fa-lightbulb"></i>
+                                        </div>
+                                        <div class="inspiration-content">
+                                            <p class="inspiration-text">"لا تكن مجرد رقم في الصف، بل كن بصمة في الحياة، وأثراً في المجتمع، ونجماً في سماء الإبداع."</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="closing-message">
+                                        <p>كل عمل في هذه المجلة يحكي قصة جهد وتفانٍ، وكل طالب شارك هو نموذج للتميز والإصرار، وكل صفحة تقلبها هي خطوة في رحلة الإبداع التي لا تنتهي.</p>
+                                        
+                                        <p><strong>نتمنى لكم قراءة ممتعة، ونتطلع إلى إبداعات أكثر في الأعداد القادمة، ونعدكم بأننا سنظل دوماً سنداً وداعماً لكل موهبة، وكل إبداع، وكل تميز.</strong></p>
+                                    </div>
+                                    
+                                    <div class="speech-signature-3d">
+                                        <div class="signature-line"></div>
+                                        <div class="signature-content">
+                                            <p class="signature-name">فريق الإشراف والتوجيه</p>
+                                            <p class="signature-role">رعاة المواهب ودعاة الإبداع</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="page-footer-3d">
+                            <div class="footer-actions">
+                                <button class="action-btn outline" onclick="magazine.goToPage(2)">
+                                    <i class="fas fa-arrow-right"></i>
+                                    السابق
+                                </button>
+                                <div class="page-indicator">
+                                    <span>صفحة 3 من 12</span>
+                                </div>
+                                <button class="action-btn" onclick="magazine.goToPage(4)">
+                                    استكشاف الأركان
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الصفحة 4: ركن التجويد -->
+                <div class="magazine-3d-page talent-3d-page" id="page-4" data-page="4">
+                    <div class="page-3d-inner">
+                        <div class="talent-3d-header" style="--talent-color: #45441A;">
+                            <div class="talent-header-bg"></div>
+                            <div class="talent-header-content">
+                                <div class="talent-badge-3d">
+                                    <i class="fas fa-book-quran"></i>
+                                </div>
+                                <div class="talent-title-content">
+                                    <h2 class="talent-title-3d">ركن التجويد</h2>
+                                    <p class="talent-subtitle-3d">جمال التلاوة وإتقان الأداء</p>
+                                    <div class="talent-stats-mini">
+                                        <span><i class="fas fa-user-graduate"></i> 8 طلاب</span>
+                                        <span><i class="fas fa-star"></i> 24 عمل</span>
+                                        <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="talent-3d-content">
+                            <div class="talent-description-3d">
+                                <div class="description-icon">
+                                    <i class="fas fa-quote-right"></i>
+                                </div>
+                                <p>نحتفي في هذا الركن بطلابنا الذين أتقنوا تلاوة القرآن الكريم، مجسدين جمال الصوت ودقة الأداء في تجويد الحروف، محافظين على أحكام التلاوة، ومؤثرين في القلوب بأصواتهم الندية.</p>
+                            </div>
+
+                            <div class="talent-showcase-3d">
+                                <div class="showcase-3d-item" onclick="showTalentDetail('تجويد', 'عبدالرحمن محمد', 'حفظ 5 أجزاء مع إتقان التجويد')">
+                                    <div class="showcase-visual-3d" style="background: linear-gradient(135deg, #45441A, #282C15);">
+                                        <div class="visual-icon-3d">
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <div class="visual-glow"></div>
+                                    </div>
+                                    <h3>الطالب المتميز</h3>
+                                    <p>عبد الرحمن محمد</p>
+                                    <div class="talent-tags">
+                                        <span class="talent-tag">حفظ 5 أجزاء</span>
+                                        <span class="talent-tag">تميز في التجويد</span>
+                                    </div>
+                                    <div class="showcase-hover">
+                                        <i class="fas fa-eye"></i>
+                                        عرض التفاصيل
+                                    </div>
+                                </div>
+
+                                <div class="showcase-3d-item" onclick="showTalentDetail('تجويد', 'يوسف أحمد', 'أجمل صوت في التلاوة المجودة')">
+                                    <div class="showcase-visual-3d" style="background: linear-gradient(135deg, #898433, #45441A);">
+                                        <div class="visual-icon-3d">
+                                            <i class="fas fa-volume-up"></i>
+                                        </div>
+                                        <div class="visual-glow"></div>
+                                    </div>
+                                    <h3>أجمل صوت</h3>
+                                    <p>يوسف أحمد</p>
+                                    <div class="talent-tags">
+                                        <span class="talent-tag">صوت مؤثر</span>
+                                        <span class="talent-tag">إتقان الأحكام</span>
+                                    </div>
+                                    <div class="showcase-hover">
+                                        <i class="fas fa-eye"></i>
+                                        عرض التفاصيل
+                                    </div>
+                                </div>
+
+                                <div class="showcase-3d-item" onclick="showTalentDetail('تجويد', 'محمد خالد', 'مشاركات في مسابقات القرآن الكريم')">
+                                    <div class="showcase-visual-3d" style="background: linear-gradient(135deg, #282C15, #45441A);">
+                                        <div class="visual-icon-3d">
+                                            <i class="fas fa-trophy"></i>
+                                        </div>
+                                        <div class="visual-glow"></div>
+                                    </div>
+                                    <h3>قارئ المستقبل</h3>
+                                    <p>محمد خالد</p>
+                                    <div class="talent-tags">
+                                        <span class="talent-tag">مشاركات مميزة</span>
+                                        <span class="talent-tag">مستقبل واعد</span>
+                                    </div>
+                                    <div class="showcase-hover">
+                                        <i class="fas fa-eye"></i>
+                                        عرض التفاصيل
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="quran-quote-3d">
+                                <div class="quran-icon">
+                                    <i class="fas fa-quran"></i>
+                                </div>
+                                <p class="arabic-text-3d">﴿ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا ﴾</p>
+                                <p class="quote-reference-3d">سورة المزمل - الآية 4</p>
+                                <div class="quran-decoration"></div>
+                            </div>
+                            
+                            <div class="talent-tip">
+                                <div class="tip-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <div class="tip-content">
+                                    <h4>نصيحة للموهوبين</h4>
+                                    <p>التجويد يحتاج إلى صبر وممارسة مستمرة، استمع إلى القراء المتقنين وكرر وراءهم.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="page-footer-3d">
+                            <div class="footer-actions">
+                                <button class="action-btn outline" onclick="magazine.goToPage(3)">
+                                    <i class="fas fa-arrow-right"></i>
+                                    السابق
+                                </button>
+                                <div class="talent-nav">
+                                    <span class="current-talent">التجويد</span>
+                                    <span class="talent-counter">1/7</span>
+                                </div>
+                                <button class="action-btn" onclick="magazine.goToPage(5)">
+                                    الركن التالي
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الصفحات 5-10: باقي الأركان (بنفس النمط مع تغيير المحتوى) -->
+                <!-- نضيف نماذج سريعة للأركان المتبقية -->
+
+                <!-- الصفحة 11: الختام -->
+                <div class="magazine-3d-page" id="page-11" data-page="11">
+                    <div class="page-3d-inner">
+                        <div class="page-header-3d">
+                            <div class="page-number-3d" data-number="12">12</div>
+                            <h2 class="page-title-3d">
+                                <i class="fas fa-heart"></i>
+                                كلمة الوداع
+                            </h2>
+                            <div class="page-subtitle">نهاية الرحلة وبداية الإبداع</div>
+                        </div>
+
+                        <div class="closing-3d-page">
+                            <div class="closing-content-3d">
+                                <div class="closing-icon-3d">
+                                    <i class="fas fa-bookmark"></i>
+                                </div>
+                                
+                                <div class="closing-header">
+                                    <h3>إلى طلابنا الأعزاء</h3>
+                                    <p class="closing-subtitle-3d">ختام العدد الأول من مجلة موهوبنا</p>
+                                </div>
+                                
+                                <div class="closing-message-3d">
+                                    <div class="message-paragraph">
+                                        <p>ها نحن نصل إلى نهاية صفحات العدد الأول من "<span class="highlight">موهوبنا</span>"، الذي سلط الضوء على إبداعاتكم الرائعة ومواهبكم المتنوعة، وكشف عن كنوز من الإبداع كانت مخبأة في صدور طلابنا.</p>
+                                    </div>
+                                    
+                                    <div class="closing-quote-3d">
+                                        <div class="quote-decoration-left">
+                                            <i class="fas fa-quote-right"></i>
+                                        </div>
+                                        <p class="quote-text-3d">"كل بداية جميلة، وكل نهاية تعلن عن بداية جديدة، وكل إنجاز يدفع إلى إنجاز أكبر."</p>
+                                        <div class="quote-decoration-right">
+                                            <i class="fas fa-quote-left"></i>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="message-paragraph">
+                                        <p>لقد شاهدنا خلال هذه الرحلة:</p>
+                                        <div class="achievements-list">
+                                            <div class="achievement-item">
+                                                <i class="fas fa-check-circle"></i>
+                                                <span>49 طالباً مبدعاً أظهروا مواهبهم</span>
+                                            </div>
+                                            <div class="achievement-item">
+                                                <i class="fas fa-check-circle"></i>
+                                                <span>172 عملاً إبداعياً في مختلف المجالات</span>
+                                            </div>
+                                            <div class="achievement-item">
+                                                <i class="fas fa-check-circle"></i>
+                                                <span>7 أركان إبداعية متنوعة وغنية</span>
+                                            </div>
+                                            <div class="achievement-item">
+                                                <i class="fas fa-check-circle"></i>
+                                                <span>رحلة قراءة استمرت 45+ دقيقة</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="message-paragraph">
+                                        <p>نعدكم بأن العدد القادم سيكون أكثر إشراقاً وتنوعاً، وسنعمل على تطوير المجلة لتكون منبراً لكل المواهب، ومرآة لكل إبداع، ومساحة لكل تميز.</p>
+                                    </div>
+                                    
+                                    <div class="final-message-box">
+                                        <div class="final-icon">
+                                            <i class="fas fa-award"></i>
+                                        </div>
+                                        <div class="final-content">
+                                            <h4>شكراً لكم</h4>
+                                            <p><strong>و دمتم مصدر إلهام وفخر، وسفراء للإبداع، وبناة للمستقبل.</strong></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="final-actions-3d">
+                                    <button class="final-action-btn primary" onclick="magazine.goToPage(0)">
+                                        <i class="fas fa-home"></i>
+                                        العودة للبداية
+                                    </button>
+                                    <a href="magazine.pdf" class="final-action-btn" download onclick="trackDownload('pdf')">
+                                        <i class="fas fa-download"></i>
+                                        تحميل النسخة الكاملة
+                                    </a>
+                                    <button class="final-action-btn outline" onclick="shareMagazine()">
+                                        <i class="fas fa-share-alt"></i>
+                                        مشاركة المجلة
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="credits-3d">
+                                <h4 class="credits-title">
+                                    <i class="fas fa-users"></i>
+                                    فريق العمل
+                                </h4>
+                                
+                                <div class="team-3d-grid">
+                                    <div class="team-3d-member">
+                                        <div class="member-avatar-3d">
+                                            <i class="fas fa-user-tie"></i>
+                                        </div>
+                                        <div class="member-info-3d">
+                                            <h5>المشرفون</h5>
+                                            <p>الإشراف العام والتوجيه</p>
+                                            <div class="member-badges">
+                                                <span class="member-badge">إشراف</span>
+                                                <span class="member-badge">توجيه</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="team-3d-member">
+                                        <div class="member-avatar-3d">
+                                            <i class="fas fa-edit"></i>
+                                        </div>
+                                        <div class="member-info-3d">
+                                            <h5>المحررون</h5>
+                                            <p>التصميم والمحتوى والتدقيق</p>
+                                            <div class="member-badges">
+                                                <span class="member-badge">تحرير</span>
+                                                <span class="member-badge">تصميم</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="team-3d-member">
+                                        <div class="member-avatar-3d">
+                                            <i class="fas fa-user-graduate"></i>
+                                        </div>
+                                        <div class="member-info-3d">
+                                            <h5>الطلاب الموهوبون</h5>
+                                            <p>مصادر الإبداع والتميز</p>
+                                            <div class="member-badges">
+                                                <span class="member-badge">إبداع</span>
+                                                <span class="member-badge">تميز</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="team-3d-member">
+                                        <div class="member-avatar-3d">
+                                            <i class="fas fa-hands-helping"></i>
+                                        </div>
+                                        <div class="member-info-3d">
+                                            <h5>الداعمون</h5>
+                                            <p>الرعاة والداعمون للمشروع</p>
+                                            <div class="member-badges">
+                                                <span class="member-badge">دعم</span>
+                                                <span class="member-badge">رعاية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="special-thanks">
+                                    <h5>
+                                        <i class="fas fa-heart"></i>
+                                        شكر خاص
+                                    </h5>
+                                    <p>لجميع من ساهم ولو بكلمة طيبة، أو تشجيع، أو دعم معنوي في إخراج هذا العمل.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="page-footer-3d">
+                            <div class="magazine-copyright-3d">
+                                <p>
+                                    <i class="fas fa-copyright"></i>
+                                    2024 مجلة موهوبنا - جميع الحقوق محفوظة
+                                </p>
+                                <p class="issue-info-3d">
+                                    <i class="fas fa-book"></i>
+                                    العدد الأول - ربيع الأول 1445هـ
+                                </p>
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="تويتر">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="انستقرام">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="يوتيوب">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="موقع إلكتروني">
+                                        <i class="fas fa-globe"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر الصفحة التالية -->
+            <button class="advanced-nav-btn next-btn" onclick="magazine.nextPage()" aria-label="الصفحة التالية">
+                <div class="btn-icon">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                <div class="btn-text">التالي</div>
+                <div class="btn-effect"></div>
+            </button>
+        </div>
+    </div>
+
+    <!-- التنقل السريع المتقدم -->
+    <div class="advanced-quick-nav">
+        <div class="quick-nav-header">
+            <i class="fas fa-compass"></i>
+            <span>تنقل سريع</span>
+        </div>
+        <div class="quick-nav-buttons">
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(0)" data-tooltip="الغلاف">
+                <i class="fas fa-home"></i>
+            </button>
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(1)" data-tooltip="الفهرس">
+                <i class="fas fa-bookmark"></i>
+            </button>
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(2)" data-tooltip="الترحيب">
+                <i class="fas fa-comment-dots"></i>
+            </button>
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(4)" data-tooltip="التجويد">
+                <i class="fas fa-book-quran"></i>
+            </button>
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(7)" data-tooltip="البرمجة">
+                <i class="fas fa-code"></i>
+            </button>
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(9)" data-tooltip="الخط">
+                <i class="fas fa-pen-nib"></i>
+            </button>
+            <button class="quick-nav-3d-btn" onclick="magazine.goToPage(11)" data-tooltip="الختام">
+                <i class="fas fa-heart"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- عناصر عائمة متطورة -->
+    <div class="advanced-floating-elements">
+        <div class="floating-3d-element el1">
+            <i class="fas fa-star"></i>
+        </div>
+        <div class="floating-3d-element el2">
+            <i class="fas fa-heart"></i>
+        </div>
+        <div class="floating-3d-element el3">
+            <i class="fas fa-book"></i>
+        </div>
+        <div class="floating-3d-element el4">
+            <i class="fas fa-lightbulb"></i>
+        </div>
+        <div class="floating-3d-element el5">
+            <i class="fas fa-gem"></i>
+        </div>
+    </div>
+
+    <!-- قارئ الصوت -->
+    <div class="audio-reader">
+        <button class="audio-btn" id="audioToggle" aria-label="تشغيل/إيقاف صوت القلب">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <div class="audio-visualizer" id="audioVisualizer"></div>
+    </div>
+
+    <!-- زر الإعدادات -->
+    <div class="settings-panel">
+        <button class="settings-btn" id="settingsToggle">
+            <i class="fas fa-cog"></i>
+        </button>
+        <div class="settings-menu" id="settingsMenu">
+            <h4>الإعدادات</h4>
+            <div class="setting-item">
+                <label for="flipSound">صوت قلب الصفحات</label>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="flipSound" checked>
+                    <span class="toggle-slider"></span>
+                </div>
+            </div>
+            <div class="setting-item">
+                <label for="animations">التأثيرات الحركية</label>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="animations" checked>
+                    <span class="toggle-slider"></span>
+                </div>
+            </div>
+            <div class="setting-item">
+                <label for="darkMode">الوضع الليلي</label>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="darkMode">
+                    <span class="toggle-slider"></span>
+                </div>
+            </div>
+            <div class="setting-item">
+                <label for="readingMode">وضع القراءة</label>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="readingMode">
+                    <span class="toggle-slider"></span>
+                </div>
+            </div>
+            <button class="reset-btn" onclick="resetSettings()">
+                <i class="fas fa-redo"></i>
+                إعادة التعيين
+            </button>
+        </div>
+    </div>
+
+    <!-- نافذة التفاصيل -->
+    <div class="detail-modal" id="detailModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeDetailModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <h3 id="modalTitle"></h3>
+                <p id="modalSubtitle"></p>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <button class="modal-btn" onclick="closeDetailModal()">
+                    <i class="fas fa-check"></i>
+                    حسناً
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- الشعار العائم -->
+    <div class="floating-logo">
+        <div class="logo-icon">
+            <i class="fas fa-book-open"></i>
+        </div>
+        <span class="logo-text">موهوبنا</span>
+    </div>
+
+    <!-- تحميل وتجهيز -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loader-3d">
+                <div class="loader-page"></div>
+                <div class="loader-page"></div>
+                <div class="loader-page"></div>
+            </div>
+            <div class="loader-text">
+                <h3>📖 مجلة موهوبنا</h3>
+                <p>جاري تحميل صفحات الإبداع...</p>
+                <div class="loader-progress">
+                    <div class="progress-bar" id="loaderBar"></div>
+                    <span class="progress-text" id="loaderText">0%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+    
+    <!-- Scripts إضافية -->
+    <script>
+        // دالة عرض تفاصيل المواهب
+        function showTalentDetail(category, name, achievement) {
+            const modal = document.getElementById('detailModal');
+            const title = document.getElementById('modalTitle');
+            const subtitle = document.getElementById('modalSubtitle');
+            const body = document.getElementById('modalBody');
+            
+            const talentData = {
+                'تجويد': {
+                    title: 'موهبة التجويد',
+                    icon: 'fas fa-book-quran',
+                    description: 'التجويد فن إتقان تلاوة القرآن الكريم، يحتاج إلى صبر وممارسة، واستماع للقراء المتقنين.',
+                    tips: [
+                        'الاستماع اليومي للقرآن',
+                        'التكرار والممارسة المستمرة',
+                        'مراجعة أحكام التجويد',
+                        'التسجيل والاستماع للنفس'
+                    ]
+                },
+                'إلقاء': {
+                    title: 'فن الإلقاء',
+                    icon: 'fas fa-microphone-alt',
+                    description: 'الإلقاء يجمع بين الصوت الواضح والإحساس العميق، مع القدرة على التعبير والتأثير.',
+                    tips: [
+                        'التدريب على التنفس الصحيح',
+                        'قراءة النصوص بصوت عال',
+                        'الاستماع للخطباء المتميزين',
+                        'التسجيل وتصحيح الأخطاء'
+                    ]
+                },
+                'تصوير': {
+                    title: 'فن التصوير',
+                    icon: 'fas fa-camera',
+                    description: 'التصوير هو رؤية الجمال في التفاصيل الصغيرة، وتحويل اللحظات العادية إلى ذكريات خالدة.',
+                    tips: [
+                        'الاهتمام بتكوين الصورة',
+                        'استخدام الإضاءة الطبيعية',
+                        'التقاط اللحظات الصادقة',
+                        'التجريب بالزوايا المختلفة'
+                    ]
+                },
+                'برمجة': {
+                    title: 'فن البرمجة',
+                    icon: 'fas fa-code',
+                    description: 'البرمجة هي لغة العصر، تمكنك من تحويل الأفكار إلى تطبيقات وحلول رقمية مبتكرة.',
+                    tips: [
+                        'تعلم الأساسيات جيداً',
+                        'الممارسة اليومية',
+                        'مشاهدة المشاريع الناجحة',
+                        'المشاركة في المسابقات'
+                    ]
+                },
+                'رسم': {
+                    title: 'فن الرسم',
+                    icon: 'fas fa-palette',
+                    description: 'الرسم هو التحدث بلغة الألوان والأشكال، والتعبير عن المشاعر والأفكار بطرق بصرية.',
+                    tips: [
+                        'الرسم اليومي ولو لخطوط بسيطة',
+                        'تعلم أساسيات الظل والنور',
+                        'التجريب بالألوان والمواد',
+                        'مشاهدة الأعمال الفنية'
+                    ]
+                },
+                'خط': {
+                    title: 'فن الخط العربي',
+                    icon: 'fas fa-pen-nib',
+                    description: 'الخط العربي هو موسيقى العين، يجمع بين جمال الحرف ودقة التشكيل وروعة التنسيق.',
+                    tips: [
+                        'التدريب على الحروف الأساسية',
+                        'استخدام الأدوات المناسبة',
+                        'الصبر والمثابرة',
+                        'دراسة أعمال الخطاطين'
+                    ]
+                },
+                'يدوية': {
+                    title: 'فن الأعمال اليدوية',
+                    icon: 'fas fa-hands',
+                    description: 'الأعمال اليدوية تحول المواد البسيطة إلى تحف فنية، وتنمّي الإبداع والمهارات الحركية.',
+                    tips: [
+                        'البدء بالمشاريع البسيطة',
+                        'استخدام المواد المتاحة',
+                        'التعلم من الفيديوهات التعليمية',
+                        'المشاركة في المعارض'
+                    ]
+                }
+            };
+            
+            const data = talentData[category] || {
+                title: 'موهبة متميزة',
+                icon: 'fas fa-star',
+                description: 'موهبة رائعة تستحق التقدير والرعاية.',
+                tips: ['الممارسة المستمرة', 'التعلم من التجارب', 'طلب النصائح من المختصين']
+            };
+            
+            title.textContent = `${data.title} - ${name}`;
+            subtitle.textContent = achievement;
+            
+            body.innerHTML = `
+                <div class="talent-modal-content">
+                    <div class="talent-modal-icon">
+                        <i class="${data.icon}"></i>
+                    </div>
+                    <div class="talent-modal-description">
+                        <p>${data.description}</p>
+                    </div>
+                    <div class="talent-modal-tips">
+                        <h4><i class="fas fa-lightbulb"></i> نصائح للتطوير:</h4>
+                        <ul>
+                            ${data.tips.map(tip => `<li><i class="fas fa-check"></i> ${tip}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="talent-modal-quote">
+                        <p>"الموهبة تحتاج إلى رعاية كي تزهر، وإلى صبر كي تثمر"</p>
+                    </div>
+                </div>
+            `;
+            
+            modal.style.display = 'flex';
+            setTimeout(() => modal.classList.add('show'), 10);
+        }
+        
+        function closeDetailModal() {
+            const modal = document.getElementById('detailModal');
+            modal.classList.remove('show');
+            setTimeout(() => modal.style.display = 'none', 300);
+        }
+        
+        // دالة مشاركة المجلة
+        function shareMagazine() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'مجلة موهوبنا - العدد الأول',
+                    text: 'اكتشف إبداعات طلابنا في مجلة موهوبنا التفاعلية',
+                    url: window.location.href
+                })
+                .then(() => magazine.showNotification('تمت المشاركة بنجاج! 🌟'))
+                .catch(() => magazine.showNotification('تم إلغاء المشاركة'));
+            } else {
+                // Fallback
+                const shareUrl = window.location.href;
+                navigator.clipboard.writeText(shareUrl)
+                    .then(() => magazine.showNotification('تم نسخ الرابط! 📋'))
+                    .catch(() => {
+                        prompt('انسخ الرابط التالي:', shareUrl);
+                        magazine.showNotification('تم نسخ الرابط! 📋');
+                    });
+            }
+        }
+        
+        // تتبع التحميل
+        function trackDownload(type) {
+            magazine.showNotification(`جاري تحميل ${type === 'pdf' ? 'ملف PDF' : 'الملف'}... ⏳`);
+            setTimeout(() => {
+                magazine.showNotification('تم بدء التحميل بنجاح! 📥');
+            }, 1000);
+            
+            // يمكن إضافة Google Analytics هنا
+            console.log(`Download tracked: ${type}`);
+        }
+        
+        // إعادة تعيين الإعدادات
+        function resetSettings() {
+            document.getElementById('flipSound').checked = true;
+            document.getElementById('animations').checked = true;
+            document.getElementById('darkMode').checked = false;
+            document.getElementById('readingMode').checked = false;
+            magazine.showNotification('تم إعادة تعيين الإعدادات ⚙️');
+        }
+        
+        // تهيئة عند التحميل
+        document.addEventListener('DOMContentLoaded', function() {
+            // إعدادات لوحة التحكم
+            const settingsToggle = document.getElementById('settingsToggle');
+            const settingsMenu = document.getElementById('settingsMenu');
+            
+            settingsToggle.addEventListener('click', function() {
+                settingsMenu.classList.toggle('show');
+            });
+            
+            // إغلاق الإعدادات عند النقر خارجها
+            document.addEventListener('click', function(event) {
+                if (!settingsToggle.contains(event.target) && !settingsMenu.contains(event.target)) {
+                    settingsMenu.classList.remove('show');
+                }
+            });
+            
+            // عداد الزوار (محاكاة)
+            const visitorCount = document.getElementById('visitorCount');
+            let count = 1234;
+            setInterval(() => {
+                count += Math.floor(Math.random() * 3);
+                visitorCount.textContent = count.toLocaleString();
+            }, 5000);
+            
+            // التأثيرات عند التمرير
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                    }
+                });
+            }, observerOptions);
+            
+            // مراقبة جميع العناصر القابلة للتحريك
+            document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+            
+            console.log('✨ مجلة موهوبنا - جاهزة بالكامل!');
+        });
+        
+        // إغلاق نافذة التفاصيل عند النقر خارجها
+        document.getElementById('detailModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeDetailModal();
+            }
+        });
+    </script>
+</body>
+</html>
